@@ -54,4 +54,221 @@ q:before, q:after {
 table {
   border-collapse: collapse;
   border-spacing: 0;
+}
+
+body {
+  padding: 2.4rem;
+  background-color: #f8f9fa;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4.8rem;
+  margin-top: 6.4rem;
+}
+.cards .card {
+  width: 30rem;
+  background-color: #f9fafb;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.2509803922);
+  padding: 2.4rem 1.6rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.cards .card h4 {
+  font-family: "Inter", sans-serif;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-top: 0.8rem;
+  margin-bottom: 2.4rem;
+}
+.cards .card p {
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+.cards .card ul {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.8rem;
+}
+.cards .card ul li {
+  font-family: "Roboto", sans-serif;
+  font-size: 1.6rem;
+  line-height: 2rem;
+  font-weight: 400;
+}
+
+.site-header {
+  background: linear-gradient(90deg, #4247a2 0%, #52b095 100%);
+  padding: 1.6rem;
+  padding-right: 2.8rem;
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2509803922);
+  border-radius: 5rem;
+}
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.site-header .container .logo img {
+  width: 8.7rem;
+  height: 2.1rem;
+}
+.site-header .container .main-navigation ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+}
+.site-header .container .main-navigation ul li a {
+  text-decoration: none;
+  font-family: "Roboto", sans-serif;
+  font-size: 1.4rem;
+  line-height: 100%;
+  color: #ffffff;
+}
+
+.hero {
+  margin-block: 6.4rem;
+}
+.hero .hero-container {
+  text-align: center;
+  font-family: "Inter", sans-serif;
+}
+.hero .hero-container h1 {
+  font-size: 4.5rem;
+  font-weight: bold;
+  line-height: 4.5rem;
+  background-image: linear-gradient(135deg, #1173d4 25%, #33cc73 75%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 0.8rem;
+}
+.hero .hero-container h2 {
+  color: #04031c;
+  font-size: 2.6rem;
+  font-weight: 400;
+  line-height: 100%;
+}
+.hero .hero-container .hero-buttons {
+  margin-top: 4rem;
+  width: 100%;
+}
+.hero .hero-container .hero-buttons a {
+  padding: 1.5rem 0.8rem;
+  border: 1px solid #1173d4;
+  border-radius: 1rem;
+  text-decoration: none;
+  text-align: center;
+  color: #1173d4;
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 2rem;
+  letter-spacing: 0%;
+}
+.hero .hero-container .hero-buttons a:hover {
+  background-color: #1173d4;
+  color: #ffffff;
+  transition: 0.3s;
+}
+.hero .hero-container .hero-buttons a:first-child {
+  border: none;
+  background-color: #1173d4;
+  color: #ffffff;
+  margin-right: 1.6rem;
+}
+.hero .hero-container .hero-buttons a:first-child:hover {
+  border: 1px solid #1173d4;
+  color: #1173d4;
+  background-color: #ffffff;
+}
+
+.routine-exams {
+  padding-top: 4rem;
+  padding-bottom: 6.4rem;
+}
+.routine-exams .exams-container {
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  color: #04031c;
+}
+.routine-exams .exams-container h3 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  line-height: 3.6rem;
+  background-image: linear-gradient(135deg, #1173d4 25%, #33cc73 75%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 2.4rem;
+}
+.routine-exams .exams-container p {
+  font-size: 1.6rem;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  line-height: 2rem;
+}
+
+.female-prevention {
+  padding-block: 6.4rem;
+  background-color: #fdefef;
+}
+.female-prevention .female-container {
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  color: #04031c;
+}
+.female-prevention .female-container h3 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  line-height: 4.5rem;
+  background-image: linear-gradient(90deg, rgba(249, 1, 111, 0.54) 0%, rgba(147, 8, 133, 0.62) 41.83%, rgba(208, 56, 170, 0.75) 70.19%, #851c87 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.male-prevention {
+  padding-block: 6.4rem;
+  background-color: #f8f9fa;
+}
+.male-prevention .male-container {
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  color: #04031c;
+}
+.male-prevention .male-container h3 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  line-height: 4.5rem;
+  background-image: linear-gradient(90deg, #3373d2 16.04%, #6f95c7 33.14%, #7bb5f5 54.51%, #0074ee 68.5%, #5ea7ef 87.02%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.important-alerts {
+  padding-block: 6.4rem;
+}
+.important-alerts .alerts-container {
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  color: #04031c;
+}
+.important-alerts .alerts-container h3 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  line-height: 4.5rem;
+  background-image: linear-gradient(90deg, #1173d4 25.96%, #33cc73 74.52%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }/*# sourceMappingURL=style.css.map */

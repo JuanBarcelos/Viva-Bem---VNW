@@ -21,7 +21,7 @@ $color-blue-primary: #1173d4;
 $color-border-default: #9fabbc;
 
 //Gradients
-$gradient-title-hero: linear-gradient(90deg, #33cc73 100%, #1173d4 0%);
+$gradient-title-hero: linear-gradient(135deg, #1173d4 25%,#33cc73 75%);
 $gradient-title-prevention-female: linear-gradient(
   90deg, rgba(249, 1, 111, 0.54) 0%, 
   rgba(147, 8, 133, 0.62) 41.83%, 
@@ -43,7 +43,7 @@ $gradient-title-alerts: linear-gradient(
 $font-family-inter: 'Inter', sans-serif;
 $font-family-roboto: 'Roboto', sans-serif;
 $font-family-poppins: 'Poppins', sans-serif;
-$line-height-heading: 45px;
+$line-height-heading: 4.5rem;
 
 //Shadows
 $shadow-default: 0px 0px 10px 0px #00000040;

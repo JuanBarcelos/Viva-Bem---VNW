@@ -1,0 +1,79 @@
+//Breakpoints (Responsividade)
+$breakpoint-mobile: 480px;
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+$breakpoint-large: 1440px;
+
+// Base
+$color-white: #ffffff;
+$color-white-light: #fefefe;
+$color-black: #000000;
+$color-subtitle-dark: #04031c;
+
+// Backgrounds
+$color-background-light: #f8f9fa;
+$color-background-card: #f9fafb;
+$color-background-prevention-female: #fdefef;
+$color-background-footer: #313461;
+
+// Accent Colors
+$color-blue-primary: #1173d4;
+$color-border-default: #9fabbc;
+
+//Gradients
+$gradient-title-hero: linear-gradient(90deg, #33cc73 100%, #1173d4 0%);
+$gradient-title-prevention-female: linear-gradient(
+  90deg, rgba(249, 1, 111, 0.54) 0%, 
+  rgba(147, 8, 133, 0.62) 41.83%, 
+  rgba(208, 56, 170, 0.75) 70.19%, 
+  #851c87 100%
+);
+$gradient-title-prevention-male: linear-gradient(
+  90deg, #3373d2 16.04%, 
+  #6f95c7 33.14%, 
+  #7bb5f5 54.51%, 
+  #0074ee 68.5%, 
+  #5ea7ef 87.02%
+);
+$gradient-title-alerts: linear-gradient(
+  90deg, #1173d4 25.96%, #33cc73 74.52%
+);
+
+//Typography (Globais)
+$font-family-inter: 'Inter', sans-serif;
+$font-family-roboto: 'Roboto', sans-serif;
+$font-family-poppins: 'Poppins', sans-serif;
+$line-height-heading: 45px;
+
+//Shadows
+$shadow-default: 0px 0px 10px 0px #00000040;
+$shadow-soft: 0px 4px 4px 0px #00000040;
+
+//Cards Map (Background + Text Colors)
+$alerts-card-colors: (
+  pink: (
+    background: #f9d5e5,
+    text: #ad346a
+  ),
+  blue: (
+    background: #cfe2f3,
+    text: #2769a3
+  ),
+  green: (
+    background: #d4edda,
+    text: #244a2d
+  ),
+  yellow: (
+    background: #ffe9c2,
+    text: #976c00
+  )
+);
+
+// Hero Header
+$hero-header-background: linear-gradient(90deg, #4247a2 0%, #52b095 100%);
+$hero-header-font-color: $color-white;
+
+// Footer
+$footer-background: $color-background-footer;
+$footer-text-color: $color-white-light;
+$footer-border: $color-border-default;
